@@ -1,0 +1,252 @@
+/* =======================
+   Container & Background
+======================= */
+.container {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.25)
+    ),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  font-family: 'Poppins', sans-serif;
+  animation: fadeInBg 2s ease-in-out;
+}
+
+/* =======================
+   Page Title
+======================= */
+.page-title {
+  font-weight: 700;
+  font-size: 10rem;
+  color: #1B5E20;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+  position: relative;
+  animation: fadeInTitle 1.2s ease forwards;
+}
+
+.page-title::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(90deg, #36af6f, #1b5e20);
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* =======================
+   Category Buttons
+======================= */
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.category-buttons button {
+  background: linear-gradient(135deg, #36af6f, #1b5e20);
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.category-buttons button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+
+.category-buttons button.MuiButton-contained {
+  background: linear-gradient(135deg, #1b5e20, #36af6f) !important;
+}
+
+/* =======================
+   Input Group (Search)
+======================= */
+.input-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 30px;
+  padding: 20px 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+.text-field {
+  width: 250px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 15px;
+}
+
+.search-button {
+  background: linear-gradient(135deg, #36af6f, #1b5e20);
+  color: #fff;
+  padding: 0.8rem 1.3rem;
+  border-radius: 0.6rem;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(54,143,111,0.3);
+  transition: all 0.3s ease;
+}
+
+.search-button:hover {
+  background: linear-gradient(135deg, #1b5e20, #36af6f);
+  box-shadow: 0 6px 18px rgba(41,122,90,0.4);
+}
+
+/* =======================
+   Image Grid & Cards
+======================= */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.8rem;
+  width: 100%;
+  max-width: 1200px;
+  padding-bottom: 60px;
+}
+
+.image-container {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image-container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+.image-item {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.image-container:hover .image-item {
+  transform: scale(1.05);
+}
+
+/* =======================
+   Captions & Map Button
+======================= */
+.image-caption {
+  padding: 15px;
+  background: rgba(27,94,32,0.15);
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.caption-name {
+  display: block;
+  font-weight: 600;
+  color: #1B5E20;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.caption-category {
+  display: block;
+  font-size: 0.9rem;
+  color: #e0f2f1;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.caption-description {
+  font-size: 0.9rem;
+  color: #f1f1f1;
+  margin-bottom: 10px;
+  line-height: 1.3rem;
+}
+
+.map-button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: linear-gradient(135deg, #36af6f, #1b5e20);
+  color: #fff;
+  font-weight: 500;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.map-button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* =======================
+   No Places Text
+======================= */
+.no-places {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #f1f1f1;
+  margin-top: 2rem;
+  font-weight: 500;
+}
+
+/* =======================
+   Animations
+======================= */
+@keyframes fadeInBg {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInTitle {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* =======================
+   Responsive
+======================= */
+@media (max-width: 768px) {
+  .text-field { width: 100%; }
+  .image-item { height: 200px; }
+  .page-title { font-size: 2.2rem; }
+  .page-title::after { width: 80px; height: 3px; }
+}
+
+@media (max-width: 480px) {
+  .input-group { flex-direction: column; }
+  .category-buttons { gap: 0.6rem; }
+  .image-item { height: 180px; }
+  .page-title { font-size: 1.8rem; }
+  .page-title::after { width: 60px; height: 2px; }
+}

@@ -1,0 +1,8 @@
+/* App.css - Modern Nature Gradient Background */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #e8f6f0, #ffffff); /* light green → white */
+  background-attachment: fixed; /* makes gradient fixed when scrolling */
+}

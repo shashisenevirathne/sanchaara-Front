@@ -1,0 +1,49 @@
+/* Container */
+.admin-container {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* Tabs */
+.MuiTabs-root {
+  background-color: #f9f9f9;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.MuiTab-root {
+  font-weight: 600;
+  text-transform: none;
+}
+
+.MuiTab-root.Mui-selected {
+  color: #1976d2;
+}
+
+/* Buttons */
+.MuiButton-root {
+  border-radius: 12px;
+  padding: 8px 20px;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.MuiButton-containedPrimary {
+  background-color: #1976d2;
+  color: white;
+}
+
+.MuiButton-outlinedError {
+  border-color: #e53935;
+  color: #e53935;
+}
+
+/* DataGrid */
+.MuiDataGrid-root {
+  border-radius: 12px;
+  background-color: #fff;
+}
+
+.MuiDataGrid-columnHeaders {
+  background-color: #f4f6f8;
+  font-weight: bold;
+}

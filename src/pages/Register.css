@@ -1,0 +1,66 @@
+.register-section {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5), 
+      rgba(0, 0, 0, 0.5)
+    ),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') 
+    no-repeat center center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInBg 2s ease-in-out;
+}
+
+.register-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 50px 40px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.register-container:hover {
+  transform: translateY(-8px);
+}
+
+.register-title {
+  color: #1B5E20; /* deep green like About */
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  animation: fadeInText 1.5s ease forwards;
+}
+
+.register-field {
+  margin-bottom: 15px !important;
+}
+
+.register-button {
+  background: linear-gradient(135deg, #1B5E20, #4CAF50);
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: background 0.3s ease;
+}
+
+.register-button:hover {
+  background: linear-gradient(135deg, #2E7D32, #66BB6A);
+}
+
+/* Animations */
+@keyframes fadeInBg {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}

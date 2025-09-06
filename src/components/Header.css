@@ -1,0 +1,72 @@
+/* Header.css - Modern Nature-Inspired Navbar */
+
+.header {
+  background: linear-gradient(135deg, #1B5E20, #66BB6A);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  padding: 0 20px;
+  transition: all 0.3s ease;
+  position: sticky; /* Navbar sticks on scroll */
+  top: 0;
+  z-index: 999;
+}
+
+.header:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.menu-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.menu-container.mobile {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.menu-container button {
+  color: #4bb652; /* Deep green text */
+  font-weight: 600;
+  text-transform: none;
+  transition: all 0.3s ease;
+}
+
+.menu-container button:hover {
+  background: rgba(54, 143, 111, 0.15); /* Soft green hover */
+  color: #225533;
+  transform: translateY(-2px);
+  border-radius: 8px;
+}
+
+.language-select {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  padding: 4px 8px;
+  color: #225533;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.language-select:hover {
+  background: rgba(54, 143, 111, 0.2);
+}
+
+.language-select .MuiSelect-select {
+  padding: 6px 10px;
+}
+
+@media (max-width: 768px) {
+  .menu-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

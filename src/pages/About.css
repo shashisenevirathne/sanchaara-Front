@@ -1,0 +1,55 @@
+/* About.css */
+.about-section {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.3), 
+      rgba(0, 0, 0, 0.3)
+    ),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80') no-repeat center center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeInBg 2s ease-in-out;
+}
+
+.about-container {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 25px;
+  padding: 60px 40px;
+  max-width: 800px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+.about-container:hover {
+  transform: translateY(-10px);
+}
+
+.about-title {
+  color: #1B5E20; /* Deep green */
+  font-weight: 700;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  animation: fadeInText 1.5s ease forwards;
+}
+
+.about-text {
+  color: #f1f1f1;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  animation: fadeInText 2s ease forwards;
+}
+
+/* Animations */
+@keyframes fadeInBg {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes fadeInText {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
